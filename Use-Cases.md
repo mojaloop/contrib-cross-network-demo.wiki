@@ -1,4 +1,4 @@
-Use cases for cross-network, cross-currency and/or multi-account
+> Please capture use cases for cross-network, cross-currency and/or multi-account transactions that are not yet fully supported by Mojaloop today. The DA will work through these to prioritise and filter them to establish an "in-scope" list for the workshop on 29/30 October
 
 ### Use Case: Cross Currency, Single Network, Fixed Receive Amount
 
