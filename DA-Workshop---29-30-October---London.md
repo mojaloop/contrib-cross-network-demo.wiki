@@ -4,7 +4,7 @@ The Design Authority is planning to meet in London on 29/30 October
 Proposed special convening of the DA to finalise design for cross-currency/cross-border followed by presentation of resulting API changes required to Miller and CCB
 
 ## Preparation
- - [Use case definitions](./usecases) and scope agreed
+ - [Use case definitions](./use-cases) and scope agreed
  - [Current proposals](https://github.com/mojaloop/mojaloop-specification/pull/22) expanded to define flows and data exchanges required
 
 ### Proposed Agenda
