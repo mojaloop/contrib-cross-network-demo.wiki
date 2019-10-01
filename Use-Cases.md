@@ -17,3 +17,26 @@ Notes:
  - Bob receives EUR
  - Alice wants to specify a fixed amount of XOF that she will send
 
+### Use Case: Cross Network, Single Currency
+- Alice wishes to send money to Clive
+- Alice lives in Indonesia, and Clive lives in Japan
+- Alice has an account with FSPA in switch I, while Clive has an account with FSPC in switch J
+- For simplicity's sake, this transaction occurs in USD
+
+Notes:
+- FSPA needs a way to discover Clive with FSPC in Switch J
+- The 2 switches (and FSPs?) need to resolve acceptable currencies between them
+
+### Single Network, Multi-Account
+- Alice holds 2 accounts with the same DFSP: Account L and Account M
+- Alice uses a single ID to accept payments: `MSISDN/255111222333`
+- Alice wishes to make sure all payments to `MSISDN/255111222333` are sent to Account M, and not sent to Account L
+
+### Cross-Network, Cross-Currency, Request to Pay (merchant payment)
+- Alice is vising Japan from her home in Indonesia
+- She gets thirsty and visits a vending machine to get a drink
+- She selects a drink, and now needs to pay 100 JPY to the vending machine
+- She holds an account with a DFSP in Indonesia, while the vending machine has an account with a DFSP in Japan
+- She scans the QR code presented to her, and initiates a payment in IDR
+
+
