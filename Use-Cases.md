@@ -51,7 +51,7 @@ Note:
 
 ### Multi-Network, Multi-FX transaction
 - Alice has AUD, while Clive has CAD, and they are connected to Switch A and B respectively
-- On their respective switches, there is no fx pair for AUD and CAD, so they will have to convert to USD first.
+- On their respective switches, there is no fx pair for AUD and CAD, so they will have to convert to an intermediary currency (e.g. USD) first.
 i.e.:
 ```
 AUD ─────> USD ─────> CAD
