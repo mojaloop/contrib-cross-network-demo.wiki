@@ -47,7 +47,18 @@ Notes:
 - Alice sends money to her friends in Australia in AUD
 
 Note:
-- The decision here is: can one account hold more than 1 currency? Or is it just 1 currency, 1 account? (this decision might already be made, and I'm just ignorant to it) Or perhaps this is scheme and DFSP specific
+- The decision here is: Can one account hold more than 1 currency? Or can 1 account hold only 1 currency? Optionally, this could be a scheme/DFSP specific rule (this decision might already be made, and I'm just ignorant to it)
 
-
+### Multi-Network, Multi-FX transaction
+- Alice has AUD, while Clive has CAD, and they are connected to Switch A and B respectively
+- On their respective switches, there is no fx pair for AUD and CAD, so they will have to convert to USD first.
+i.e.:
+```
+AUD ─────> USD ─────> CAD
+ └─SwitchA─┘ └─SwitchB─┘
+```
+- In SwitchA, there are 2x FX providers that can convert AUD to USD: Fᵃᵘ¹ and Fᵃᵘ²
+- In SwitchB, there are 2x FX providers that can convert USD to CAD: Fᵘᶜ¹ and Fᵘᶜ²
+- This means that there are 2*2 = 4 possible routes between Alice and Clive after completing 2x currency conversions
+- The switche(s) must find the most suitable path and quote for Alice to send funds to Clive
 
