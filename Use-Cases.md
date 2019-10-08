@@ -39,4 +39,15 @@ Notes:
 - She holds an account with a DFSP in Indonesia, while the vending machine has an account with a DFSP in Japan
 - She scans the QR code presented to her, and initiates a payment in IDR
 
+### Single Network, Multi-Account and Currency
+>disregard if this is too far out of scope
+- Alice has a bank account with DFSP1, which allows her to bank in USD and AUD
+- She has one payment identifier `IBAN/00001111` which she gives to her employer
+- Alice's salary is paid in USD from her employer
+- Alice sends money to her friends in Australia in AUD
+
+Note:
+- The decision here is: can one account hold more than 1 currency? Or is it just 1 currency, 1 account? (this decision might already be made, and I'm just ignorant to it) Or perhaps this is scheme and DFSP specific
+
+
 
