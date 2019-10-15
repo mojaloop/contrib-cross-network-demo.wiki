@@ -62,3 +62,9 @@ AUD ─────> USD ─────> CAD
 - This means that there are 2*2 = 4 possible routes between Alice and Clive after completing 2x currency conversions
 - The switche(s) must find the most suitable path and quote for Alice to send funds to Clive
 
+### Use Case: Cross Currency, Cross Network, Bulk Payments
+
+ - A company MojaBux wants to run payroll with employees in different currency markets with Mojaloop Switches.
+ - MojaBux wants to send payments in USD
+ - Employees over the globe (connected Mojaloop based Hubs) receive in EUR, CAD, AUD, GBP, USD
+ - MojaBux specifies the amount thats to be sent (SEND Amount)
