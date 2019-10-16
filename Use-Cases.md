@@ -46,13 +46,14 @@ Notes:
 - Alice's salary is paid in USD from her employer
 - Alice sends money to her friends in Australia in AUD
 
+Note:
+- The decision here is: Can one account hold more than 1 currency? Or can 1 account hold only 1 currency? Optionally, this could be a scheme/DFSP specific rule (this decision might already be made, and I'm just ignorant to it)
+
 ### Cross Network, Multi-Currency Receiving
 - The reason for dual (or multi) currencies in poor countries are often due to high inflation rates or for historic reasons. 
 - One example is Liberia where US dollars are used alongside the Liberian dollar. An account holder in Liberia often has two accounts, one in USD and one in LRD. 
 - If the account holder would like someone in for example Ivory Coast to receive a specific amount XOF, there needs to be a way for the account holder in Liberia to say which of the currencies that the amount should be converted from (USD or LRD) as the account holder has an account for both.
 
-Note:
-- The decision here is: Can one account hold more than 1 currency? Or can 1 account hold only 1 currency? Optionally, this could be a scheme/DFSP specific rule (this decision might already be made, and I'm just ignorant to it)
 
 ### Multi-Network, Multi-FX transaction
 - Alice has AUD, while Clive has CAD, and they are connected to Switch A and B respectively
