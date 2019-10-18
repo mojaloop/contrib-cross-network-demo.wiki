@@ -74,3 +74,12 @@ AUD ─────> USD ─────> CAD
  - MojaBux wants to send payments in USD
  - Employees over the globe (connected Mojaloop based Hubs) receive in EUR, CAD, AUD, GBP, USD
  - MojaBux specifies the amount thats to be sent (SEND Amount)
+
+### Use Case: Cross Currency, Cross Network, Fixed Receive Amount
+
+- Alice wishes to send money to Clive
+- Alice lives in Uganda, and Clive lives in Rwanda
+- Alice has an account with FSPA in switch I, while Clive has an account with FSPB in switch J
+- Alice is sending UGX 
+- Clive receives RWF
+- Alice wants to specify a fixed amount of RWF that Clive will receive, and get quote for transaction including FX rate plus any other charges set between the FSP's and/or FX transaction
